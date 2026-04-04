@@ -1,5 +1,8 @@
 # The Pillgineers
-This project was created in a team of 3 students where we designed this product for the Make:Able DT Challenge
+This project was created in a team of 3 students where we designed this product for the Make:Able DT Challenge in 2024, where we were a World Finalist
+
+
+---
 
 
 
