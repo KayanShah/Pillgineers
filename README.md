@@ -19,8 +19,11 @@ With this in mind, we designed our product and researched other important detail
 
 ---
 
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/5aac83f4-4724-41fa-99c8-dd5acb109f86" />
 
 
+
+---
 **All copies, modified versions, or public deployments of this software
 must retain attribution to "The Pillgineers" as the original authors.**
 
