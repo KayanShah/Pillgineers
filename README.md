@@ -3,6 +3,8 @@
 
 This project was created by a team of 3 students for the Make:Able DT Challenge 2024, where we became World Finalists out of thousands of teams.
 
+The project gained a lot of traction in our school and we were invited to present in assemblies (PowerPoint attached).
+
 ### The Submission
 
 As part of our submission, we created a 4-minute video showcasing the product and the story behind it.
